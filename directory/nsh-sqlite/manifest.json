@@ -1,0 +1,17 @@
+{
+  "id": "nsh-sqlite",
+  "name": "nsh-sqlite",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add github:honsunrise/nsh-sqlite. Embedded SQLite for Native Shell apps in Rust and TSX with selectable rusqlite (bundled SQLite) and Turso backends: WAL mode, FTS5, atomic batches, read-only/immutable opens, and NSH fs capability checks.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/nsh-sqlite",
+  "website": null,
+  "publishedAt": "2026-12-28T00:00:00Z"
+}
