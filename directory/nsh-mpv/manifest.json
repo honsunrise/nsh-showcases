@@ -1,0 +1,15 @@
+{
+  "id": "nsh-mpv",
+  "name": "nsh-mpv",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-mpv. Media playback control, MPV IPC JSON protocol client, subtitle/track/playlist management, and pure-Rust media container probing for Native Shell in Rust and TSX, backed by libmpv-rs.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libmpv-rs",
+  "website": null,
+  "publishedAt": "2026-12-30T00:00:00Z"
+}
