@@ -1,0 +1,17 @@
+{
+  "id": "nsh-ssh",
+  "name": "nsh-ssh",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-ssh. Pure-Rust async SSH2 client, interactive PTY shells, SFTP file transfers, local port forwarding, and known_hosts verification for Native Shell in Rust and TSX, backed by libsshc.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libsshc",
+  "website": null,
+  "publishedAt": "2026-12-30T00:00:00Z"
+}
