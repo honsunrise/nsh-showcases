@@ -1,0 +1,18 @@
+{
+  "id": "nsh-openoppai",
+  "name": "nsh-openoppai",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-openoppai. Pure-Rust 2D soft-body physics lab (<OpenOppai />), 21-landmark hand gesture recognizers, tiny-skia renderer, and 60 FPS Loop-subdivided NatuPy 3D FEM visualizer (<NatuPyView />) for Native Shell in Rust and TSX.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/honsunrise/openoppai",
+  "website": "https://honsunrise.github.io/openoppai/",
+  "publishedAt": "2026-12-30T00:00:00Z"
+}
