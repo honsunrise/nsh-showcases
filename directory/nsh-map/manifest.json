@@ -1,0 +1,18 @@
+{
+  "id": "nsh-map",
+  "name": "nsh-map",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-map. Interactive Web Mercator tile, GeoJSON, marker, and polyline map module and MapView component for Native Shell in Rust and TSX, with pure-Rust raster compositing, capability-gated tile caching, and optional native WebView adapters.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "Web"
+  ],
+  "source": "https://github.com/honsunrise/nsh-map",
+  "website": null,
+  "publishedAt": "2026-12-30T00:00:00Z"
+}
