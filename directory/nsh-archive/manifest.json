@@ -1,0 +1,17 @@
+{
+  "id": "nsh-archive",
+  "name": "nsh-archive",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-archive. Safe pure-Rust ZIP, TAR, GZIP, and ZSTD archive creation, inspection, and extraction with zip-slip and zip-bomb defenses for Native Shell in Rust and TSX, backed by libarchiver.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libarchiver",
+  "website": null,
+  "publishedAt": "2026-12-30T00:00:00Z"
+}
