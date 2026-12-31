@@ -1,0 +1,17 @@
+{
+  "id": "nsh-image",
+  "name": "nsh-image",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-image. Pure-Rust image decoding, encoding, resizing, cropping, color adjustments, EXIF metadata, perceptual hashing, and QR code generation for Native Shell in Rust and TSX, backed by libimage.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libimage",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
