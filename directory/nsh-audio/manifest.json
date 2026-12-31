@@ -1,0 +1,17 @@
+{
+  "id": "nsh-audio",
+  "name": "nsh-audio",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-audio. Pure-Rust audio decoding, resampling, FFT spectrum analysis, waveform peak/RMS extraction, multi-track mixing, and WAV encoding for Native Shell in Rust and TSX, backed by libaudio.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libaudio",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
