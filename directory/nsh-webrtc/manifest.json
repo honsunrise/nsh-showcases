@@ -2,7 +2,7 @@
   "id": "nsh-webrtc",
   "name": "nsh-webrtc",
   "author": "honsunrise",
-  "description": "An nshm: install with nsh add nsh-webrtc. Pure-Rust WebRTC peer connections, SDP offer/answer negotiation, ICE/DTLS/SCTP data channels, and RTP/STUN diagnostics for Native Shell in Rust and TSX, backed by libwebrtc-rs.",
+  "description": "An nshm: install with nsh add nsh-webrtc. WebRTC peer connections in pure Rust, with SDP offers and answers and text or binary data channels, for Native Shell in Rust and TSX. For peers that reach each other directly: STUN and TURN are not supported yet.",
   "category": "library",
   "platforms": [
     "iOS",
