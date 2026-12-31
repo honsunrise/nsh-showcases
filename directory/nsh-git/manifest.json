@@ -1,0 +1,15 @@
+{
+  "id": "nsh-git",
+  "name": "nsh-git",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-git. Dual-backend Git repository inspection, status, diffs, commits, branches, tags, and staging (gitoxide + libgit2) for Native Shell in Rust and TSX, backed by libgit-rs.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libgit-rs",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
