@@ -1,0 +1,15 @@
+{
+  "id": "nsh-clipboard",
+  "name": "nsh-clipboard",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-clipboard. Clipboard read and write for text, HTML, RTF, SVG, PNG images and file lists, a change watcher, and a searchable history with pins, tags and JSON export that detects concealed entries such as password manager copies.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libclipboard",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
