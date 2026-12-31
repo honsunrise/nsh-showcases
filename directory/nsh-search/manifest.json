@@ -1,0 +1,17 @@
+{
+  "id": "nsh-search",
+  "name": "nsh-search",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-search. Pure-Rust hybrid full-text, BM25, fuzzy, CJK, and vector semantic search engine with Tantivy and RRF fusion for Native Shell in Rust and TSX, backed by libsearch.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libsearch",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
