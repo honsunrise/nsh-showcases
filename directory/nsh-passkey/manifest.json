@@ -1,0 +1,17 @@
+{
+  "id": "nsh-passkey",
+  "name": "nsh-passkey",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-passkey. WebAuthn/FIDO2 passkey registration, assertion verification, CBOR/COSE attestation parsing, and platform authenticator bridges for Native Shell in Rust and TSX, backed by libpasskey.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libpasskey",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
