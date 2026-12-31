@@ -1,0 +1,17 @@
+{
+  "id": "nsh-webrtc",
+  "name": "nsh-webrtc",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-webrtc. Pure-Rust WebRTC peer connections, SDP offer/answer negotiation, ICE/DTLS/SCTP data channels, and RTP/STUN diagnostics for Native Shell in Rust and TSX, backed by libwebrtc-rs.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libwebrtc-rs",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
