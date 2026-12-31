@@ -1,0 +1,15 @@
+{
+  "id": "nsh-netcfg",
+  "name": "nsh-netcfg",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-netcfg. System proxy management, PAC/rule evaluation, routing table, listening socket inspection, hosts lookup, and DNS/TCP/TLS diagnostics for Native Shell in Rust and TSX, backed by libnetcfg.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libnetcfg",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
