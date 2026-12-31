@@ -1,0 +1,17 @@
+{
+  "id": "nsh-nfc",
+  "name": "nsh-nfc",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-nfc. NDEF record and message encoding and decoding, ISO 7816 APDU framing, and smart card and NFC tag I/O through PC/SC readers on desktop. On iOS and Android it provides the NDEF codec only, without tag reading.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libnfc",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
