@@ -1,0 +1,17 @@
+{
+  "id": "nsh-hex",
+  "name": "nsh-hex",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-hex. Binary hex editing for large files with a piece table, undo and redo, byte, hex and text search, a data inspector, checksums, entropy profiles, binary diffing and ELF64, PNG and ZIP header schemas, for Native Shell in Rust and TSX.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/hex-editor",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
