@@ -1,0 +1,17 @@
+{
+  "id": "nsh-mcp",
+  "name": "nsh-mcp",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-mcp. Pure-Rust Model Context Protocol (MCP) JSON-RPC 2.0 client and server runtime over stdio and Streamable HTTP/SSE for Native Shell in Rust and TSX, backed by libmcp-rs.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libmcp-rs",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
