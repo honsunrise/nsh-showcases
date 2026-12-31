@@ -1,0 +1,15 @@
+{
+  "id": "nsh-print",
+  "name": "nsh-print",
+  "author": "honsunrise",
+  "description": "An nshm: install with nsh add nsh-print. Pure-Rust IPP 2.0 client, raw TCP 9100 printing, ESC/POS receipt, ZPL/TSPL thermal label compilers, and OS printer discovery for Native Shell in Rust and TSX, backed by libprint.",
+  "category": "library",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/honsunrise/libprint",
+  "website": null,
+  "publishedAt": "2026-12-31T00:00:00Z"
+}
