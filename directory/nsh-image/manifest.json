@@ -2,7 +2,7 @@
   "id": "nsh-image",
   "name": "nsh-image",
   "author": "honsunrise",
-  "description": "An nshm: install with nsh add nsh-image. Pure-Rust image decoding, encoding, resizing, cropping, color adjustments, EXIF metadata, perceptual hashing, and QR code generation for Native Shell in Rust and TSX, backed by libimage.",
+  "description": "An nshm: install with nsh add nsh-image. Pure-Rust image decoding, transcoding, resizing, cropping, rotation, blur, sharpening and color adjustments, EXIF metadata reading and stripping, palette extraction, perceptual hashing and PNG optimization for Native Shell in Rust and TSX.",
   "category": "library",
   "platforms": [
     "iOS",
